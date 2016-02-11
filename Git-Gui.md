@@ -10,6 +10,17 @@ Tu remplis le "Commit message" et puis "Commit".
 Puis "Push" et tu choisis la branche.
 Et normalement, c'est bon (après nom d'utilisateur et mot de passe).
 
+Pour "rafraîchir" Git GUI:
+Faire Remote -> Fetch from -> origin
+
+Pour fusionner deux branches:
+Puis faire Merge -> Local Merge. Choisir un branch local ou sur le repository.
+Donc, pour mettre à jour localement un branch : rafraîchir Git GUI puis fusionner avec le branch du serveur.
+
+Pour changer de branch déjà créé sur le disque dur:
+Branch -> Check out
+Choisir branch (et laisser le reste tel quel si on veut automatiquement mettre à jour les données locales).
+
 Pour rouvrir le répertoire Git, ça se fait au démarrage de Git GUI (si tu recharges le répertoire créé en copiant la source, il a conservé le lien avec le serveur ;) )
 
 Moralité : Le répertoire Git sur ton disque dur n'est peut-être pas le bon endroit pour travailler directement... Il est préférable de copier les fichiers téléchargés dans un autre dossier pour les modifier (ça évite les bourdes et fait une copie de sécurité :p). Puis, tu les re-collent dans le dossier Git, et tu recommences pour "Push" ;)
