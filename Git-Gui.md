@@ -1,7 +1,7 @@
 Quand tu lances Git GUI, tu choisis "Clone existing Repository".
 Pour la source, tu mets https://github.com/DocSkellington/Projet.git et "Target" le dossier sur ton disque dur.
 Une fois que Git a fini de se synchroniser/cloner, tu es sur la branche "master".
-Pour changer de branche, tu fais Branch->Create... Tu remplis Name. Tu choisis "Tracking Branch" dans "Starting Revision", puis tu choisis quel branche tu veux. Create. (Attention, apparemment, ça supprime les documents stockés dans le répertoire ;) )
+Pour changer de branche, tu fais Branch->Create... Tu remplis Name (visiblement, le nom doit être le même que celui du repository). Tu choisis "Tracking Branch" dans "Starting Revision", puis tu choisis quel branche tu veux. Create. (Attention, apparemment, ça supprime les documents stockés dans le répertoire ;) )
 Et tu devrais avoir les documents dans ton dossier.
 
 Pour "push":
