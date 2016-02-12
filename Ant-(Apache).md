@@ -23,4 +23,7 @@ We must have 4 targets:
 2. Go to the directory with the build.xml file
 3. Type: `ant clean` (to be sure), `ant build` and `ant run`
 
+# Example
+In the "Divers" branch, there is a "ant" folder with a few files.
+
 And that's it!
