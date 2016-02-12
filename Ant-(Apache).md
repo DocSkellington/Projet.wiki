@@ -3,8 +3,8 @@ See [Download page](http://ant.apache.org/bindownload.cgi) and [the Manual](http
 
 # Creating a ant file
 * The file must be a .xml file (let's call it build.xml).
-* The file must start with the <project> tag.
-* Each target must have its own <target> tag.
+* The file must start with the project tag.
+* Each target must have its own target tag.
 
 # Organizing files
 * The source files must be under src directory (./src)
