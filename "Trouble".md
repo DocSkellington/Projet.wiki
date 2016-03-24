@@ -1,0 +1,1 @@
+* It's possible (in 3+ players games) for a player to move to a case which will then prevent another player for moving there, and leaving said player with no reachable case.
