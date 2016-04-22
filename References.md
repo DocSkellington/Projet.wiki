@@ -9,3 +9,7 @@ Code:
 Cookandcode
 
 http://stackoverflow.com/questions/9419252/why-does-this-simple-java-swing-program-freeze (Thread for new Game)
+
+Rapport:
+Dijkstra
+http://vasir.net/blog/game_development/dijkstras_algorithm_shortest_path/
